@@ -43,12 +43,17 @@ this.age = age;
 -- can extend a class much like JavaScript! --
 
 class SuperUser extends User{
+
 bool isAdmin;
+
 SuperUser( String name, int age, bool isAdmin ) : super(username, age){ 
+
 this.isAdmin = isAdmin.
+
 } // super is much like JavaScript's super.
 
 void publish(){
+
 print('published')
 }
 }
