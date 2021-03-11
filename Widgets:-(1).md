@@ -1,3 +1,4 @@
+ ( Similar to HTML tags )
 Widgets are essentially containers like in HTML.
 All Widgets are Classes, each Widget has it's own Class.
 Widgets contain properties (styling): color, text-alignment, max lines, elevation, disabled, etc...
