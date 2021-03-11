@@ -32,7 +32,7 @@ this.age = age;
 }
 }
 
--- can extend a class much like JavaScript!
+-- can extend a class much like JavaScript! --
 
 class SuperUser extends User{
 bool isAdmin;
