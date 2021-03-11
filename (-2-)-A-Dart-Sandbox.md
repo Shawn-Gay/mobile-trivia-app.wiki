@@ -7,7 +7,8 @@ void main() {
     print('hello ${i + 1}');
   }
 }
- -- result --
+
+-- result --
 
 // hello 1
 
