@@ -15,10 +15,6 @@ class **test** extends StatelessWidget {
     );
   }
 } 
-// This is automatically refresh the view to see live updates
-
-// auto refresh by using something called **Hot Reload**
-
 
 Stateless Widgets: cannot change over time.
 
