@@ -1,15 +1,23 @@
 void main(){
+
 User userOne = User() // similar to JavaScripts 'new' Object )
+
 // userOne.age == 18
+
 // userOne.username == 'shawn'
+
 userOne.login() // prints 'user has... 
+
 }
 
 class User {
+
 String username = 'shawn';
+
 int age = 18;
 
 void login(){
+
 print('user has logged in')
 }
 }
