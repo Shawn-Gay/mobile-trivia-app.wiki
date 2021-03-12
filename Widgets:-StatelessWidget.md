@@ -1,6 +1,6 @@
 To regularly see changes made, the file must be restarted/re-ran.
 - This is very annoying while developing a front-end.
-- JavaScript used something called nodemon to update after each save / Flutter uses Stateless Widget.
+- JavaScript used something called nodemon to update after each save / Flutter uses Hot Reloading.
 
 
 class **test** extends StatelessWidget {
