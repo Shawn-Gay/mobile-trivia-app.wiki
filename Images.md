@@ -11,6 +11,8 @@ Or change it to-->  image: AssetImage('assets/elephant.jpg')
 
 Make sure to call it in the pubspec.yaml and have a folder with the saved images.
 
+***
+
 Shortcut: child: Image.asset('assets/elephant.jpg')
 
 Shortcut: child: Image.network('assets/elephant.jpg')
