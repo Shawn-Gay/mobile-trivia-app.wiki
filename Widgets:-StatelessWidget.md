@@ -8,9 +8,9 @@ class **test** extends StatelessWidget {
   Widget build(BuildContext context) { // Build is the **Hot Reload**  Widget, by rebuilding any updates to the 
 code, hence 'build'
     return Container(
-    )
-  }
-}
+    );
+  };
+};
 );
 
 Stateless Widgets: cannot change over time.
