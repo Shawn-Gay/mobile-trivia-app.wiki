@@ -15,6 +15,7 @@ code, hence 'build'
   }
 }
 
+This must be ran in debug mode on VScode depending on the version of Flutter.
 
 Stateless Widgets: cannot change over time.
 
