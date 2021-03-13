@@ -1,0 +1,1 @@
+Dart literally uses async & await, exactly how JS uses it.
